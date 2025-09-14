@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel = 'stylesheet' href = '{{url_for("static", path = "style.css")}}'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>append new Autor</title>
+</head>
+<body>
+    <header>
+        <h1>library manager</h1>
+        <nav>
+            <a href = '{{url_for("startpage")}}'>all Autors</a>
+            <a href = "{{url_for('ab')}}">all Books</a>
+            <a href = "{{url_for('newautor')}}">add new Autor</a>
+        </nav>
+
+    </header>
+    <main>
+        <h2>append new Autors</h2>
+        <form method = 'post' action = "/newautor"> 
+            <p>name: <input type = 'text' name = 'name'></p>
+            <p><button type = "submit" >Post</button></p>
+        </form>
+
+        
+    </main>
+</body>
+</html>

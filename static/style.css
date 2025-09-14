@@ -1,0 +1,32 @@
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif
+}
+
+header{
+
+    background-color: rgb(36, 123, 126);
+    color: rgb(252, 57, 4); 
+    padding: 10px;
+    }
+
+nav a{
+    text-decoration: none;
+    color: rgb(161, 37, 3);
+    margin: 0px 10px;
+}
+nav a:hover{
+    text-decoration: underline;
+    color: white;
+}
+
+.delete{
+    color: rgb(8, 1, 1);
+    background-color: red;
+    padding: 6px;
+    border-radius: 7px;
+}
+
+.delete:hover{
+    background-color: rgb(125, 2, 2);
+
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel = 'stylesheet' href = '{{url_for("static", path = "style.css")}}'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autors</title>
+</head>
+<body>
+    <header>
+        <h1>library manager</h1>
+        <nav>
+            <a href = '{{url_for("startpage")}}'>all Autors</a>
+            <a href = "{{url_for('ab')}}">all Books</a>
+            <a href = "{{url_for('newautor')}}">add new Autor</a>
+        </nav>
+
+    </header>
+    <main>
+        <h2>list of Autors</h2>
+        <ul>
+            {% for q in autors %}
+            <li>{{q.name}} <a href = '/cbook/{{q.id}}'>add Book</a> <form method = "post" action = "/delautor/{{q.id}}" style = "display: inline;">
+
+                <button type = 'submit' class = 'delete'>delete</button>
+
+
+            </form></li>
+            {% endfor %}
+
+        </ul>
+    </main>
+</body>
+</html>
